@@ -1,0 +1,24 @@
+services:
+  pw-tests:
+    build: .
+    container_name: playwright-tests
+    environment:
+      - CI=true
+      - HEADLESS=true
+      - LOG_LEVEL=info
+      # - BASE_URL=https://your-url-here
+    volumes:
+      - ./allure-results:/app/allure-results
+      - ./allure-report:/app/allure-report
+      - ./test-results:/app/test-results
+      - ./downloads:/app/downloads
+    command: npm run test:allure
+
+  allure:
+    image: mcr.microsoft.com/playwright:v1.49.0-jammy
+    working_dir: /app
+    volumes:
+      - ./allure-results:/app/allure-results
+    ports:
+      - "5050:5050"
+    command: npx allure serve allure-results -p 5050 -h 0.0.0.0

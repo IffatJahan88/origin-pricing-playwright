@@ -1,0 +1,12 @@
+node_modules
+dist
+allure-results
+allure-report
+test-results
+downloads
+.git
+.gitignore
+.DS_Store
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml

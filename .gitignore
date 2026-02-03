@@ -1,0 +1,87 @@
+############################
+# Node / Package managers
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+############################
+# Build outputs
+############################
+dist/
+build/
+out/
+
+############################
+# Playwright / Test artifacts
+############################
+test-results/
+playwright-report/
+blob-report/
+screenshots/
+videos/
+traces/
+downloads/
+
+############################
+# Allure
+############################
+allure-results/
+allure-report/
+
+############################
+# Environment files
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# Coverage
+############################
+coverage/
+.nyc_output/
+
+############################
+# Logs
+############################
+logs/
+*.log
+
+############################
+# IDE / Editors
+############################
+.vscode/
+.idea/
+*.iml
+
+############################
+# OS specific
+############################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+############################
+# Docker
+############################
+.dockerignore
+docker-compose.override.yml
+
+############################
+# Husky / Git
+############################
+.husky/_
+
+############################
+# Temporary / misc
+############################
+tmp/
+temp/
+.cache/
