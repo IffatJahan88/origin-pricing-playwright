@@ -1,6 +1,11 @@
 import * as fs from "fs";
 import * as path from "path";
 
+/**
+ * Utility for downloading files via Playwright's request context.
+ * Designed for stable, headless-safe downloads in CI/Docker environments.
+ */
+
 export function ensureDir(dirPath: string) {
   fs.mkdirSync(dirPath, { recursive: true });
 }

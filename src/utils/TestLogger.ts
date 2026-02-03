@@ -1,6 +1,8 @@
 import { TestInfo } from "@playwright/test";
 import { logger } from "./Logger";
 
+/** Test-scoped logging utilities */
+
 export function getTestLogger(testInfo?: TestInfo) {
   if (!testInfo) return logger;
 

@@ -19,7 +19,7 @@
     "allure:report": "npx allure generate allure-results -o allure-report --clean",
     "allure:generate": "npx allure generate allure-results -o allure-report --clean",
     "allure:open": "npx allure open allure-report",
-    "allure:full": "npm run allure:clean && npm run test:allure && npm run allure:report && npm run allure:open",
+    "test:e2e": "npm run allure:clean && npm run test:allure && npm run allure:report && npm run allure:open",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",

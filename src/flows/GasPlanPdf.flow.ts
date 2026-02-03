@@ -5,6 +5,12 @@ import { PlanPDFPage } from "../pages/PlanPDFPage";
 import * as path from "path";
 import { logger } from "../utils/Logger";
 
+/**
+ * Flow layer encapsulates business journeys that span
+ * multiple pages and actions, keeping specs readable
+ * and enabling reuse across scenarios.
+ */
+
 export async function openFirstGasPlanPdfTab(
   pricingPage: PricingPage,
   testContext: TestContext,

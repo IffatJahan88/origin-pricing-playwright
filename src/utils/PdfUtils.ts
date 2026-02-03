@@ -1,6 +1,9 @@
 import * as fs from "fs";
+/**
+ * Centralised structured logger for framework-wide logging.
+ */
 
-const { PDFParse } = require("pdf-parse");
+import { PDFParse } from "pdf-parse";
 
 export async function readPdfText(filePath: string): Promise<string> {
   const buffer = fs.readFileSync(filePath);

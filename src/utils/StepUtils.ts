@@ -2,6 +2,8 @@ import { Page, TestInfo } from "@playwright/test";
 import { allure } from "allure-playwright";
 import { attachScreenshot } from "./ScreenshotUtils";
 
+/** Step wrapper utilities for tests */
+
 export async function step(
   name: string,
   page: Page,
